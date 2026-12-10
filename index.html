@@ -513,6 +513,17 @@
     line-height: 0.98;
     margin: 12px 0 10px;
   }
+  /* Nota chica debajo del precio, para marcar que es de lanzamiento.
+     Va afuera del .price porque ese texto lo reescribe la base. */
+  .price-nota {
+    display: block;
+    font-family: var(--f-mono);
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--grey);
+    margin: -11px 0 18px;
+  }
   .feature .price {
     font-family: var(--f-mono);
     font-size: 15px;
@@ -1019,6 +1030,7 @@
         <span class="label">Camisa</span>
         <h3>Camisa Filosof&iacute;a</h3>
         <div class="price">$ 1.950</div>
+        <span class="price-nota">Precio de lanzamiento</span>
         <p class="desc">Camisa de manga corta en <strong>beige</strong>, con el cuello contrastado en <strong>camel</strong>. Corte amplio, ca&iacute;da recta.</p>
         <p class="desc">Estampado en <strong>DTF</strong>, que imita el bordado: es lo que esta tela pide.</p>
         <p class="desc">Dise&ntilde;ada y confeccionada meticulosamente, pieza por pieza.</p>
