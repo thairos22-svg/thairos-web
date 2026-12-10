@@ -661,6 +661,9 @@
 
   /* lookbook */
 
+  /* El lookbook va por prenda: cada grupo con su titulo arriba. */
+  .lb-grupo + .lb-grupo { margin-top: clamp(28px, 3.4vw, 50px); }
+  .lb-grupo > .label { display: block; margin-bottom: 12px; }
   .lookbook { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
   .lookbook button {
     aspect-ratio: 3 / 4;
@@ -1013,7 +1016,7 @@
         </div>
       </div>
       <div>
-        <span class="label">Camisa &middot; Producci&oacute;n corta</span>
+        <span class="label">Camisa</span>
         <h3>Camisa Filosof&iacute;a</h3>
         <div class="price">$ 1.950</div>
         <p class="desc">Camisa de manga corta en <strong>beige</strong>, con el cuello contrastado en <strong>camel</strong>. Corte amplio, ca&iacute;da recta.</p>
@@ -1204,17 +1207,30 @@
       <h2>Lookbook</h2>
       <span class="label">Tocá para ampliar</span>
     </div>
-    <div class="lookbook">
-      <button class="rise photo" type="button" aria-label="Ampliar foto del lookbook"><img src="img/lb1.jpg" alt="Remera negra Thairos bajando una escalera, junto a un tapiz antiguo." loading="lazy" /></button>
-      <button class="rise photo" type="button" aria-label="Ampliar foto del lookbook"><img src="img/lb4.jpg" alt="Remera negra Thairos con estampa fotografica, caminando por una terraza." loading="lazy" /></button>
-      <button class="rise photo" type="button" aria-label="Ampliar foto del lookbook"><img src="img/lb2.jpg" alt="Remera negra Thairos sostenida al frente, en una terraza." loading="lazy" /></button>
-      <button class="rise photo" type="button" aria-label="Ampliar foto del lookbook"><img src="img/lb3.jpg" alt="Detalle de la estampa fotografica sobre algodon negro." loading="lazy" /></button>
-      <button class="rise photo" type="button" aria-label="Ampliar foto del lookbook"><img src="img/lb-metal.jpg" alt="Remera gris Thairos Metal caminando por la calle, de espaldas." loading="lazy" /></button>
-      <button class="rise photo" type="button" aria-label="Ampliar foto del lookbook"><img src="img/lb-suki.jpg" alt="Remera gris Suki en la calle, cuerpo entero." loading="lazy" /></button>
-      <button class="rise photo" type="button" aria-label="Ampliar foto del lookbook"><img src="img/j-escalera.jpg" alt="Polo Boxy verde en una escalera con alfombra roja." loading="lazy" /></button>
-      <button class="rise photo" type="button" aria-label="Ampliar foto del lookbook"><img src="img/j-espalda.jpg" alt="Espalda del Polo Boxy, con el escudo a la altura del cuello." loading="lazy" /></button>
-      <button class="rise photo" type="button" aria-label="Ampliar foto del lookbook"><img src="img/j-perfil.jpg" alt="Polo Boxy de perfil, frente a una proyeccion del mar." loading="lazy" /></button>
-      <button class="rise photo" type="button" aria-label="Ampliar foto del lookbook"><img src="img/j-sala.jpg" alt="Polo Boxy en una sala blanca, con una proyeccion de fondo." loading="lazy" /></button>
+    <div class="lb-grupo">
+      <span class="label">Remeras negras</span>
+      <div class="lookbook">
+        <button class="rise photo" type="button" aria-label="Ampliar foto del lookbook"><img src="img/lb1.jpg" alt="Remera negra Thairos bajando una escalera, junto a un tapiz antiguo." loading="lazy" /></button>
+        <button class="rise photo" type="button" aria-label="Ampliar foto del lookbook"><img src="img/lb4.jpg" alt="Remera negra Thairos con estampa fotografica, caminando por una terraza." loading="lazy" /></button>
+        <button class="rise photo" type="button" aria-label="Ampliar foto del lookbook"><img src="img/lb2.jpg" alt="Remera negra Thairos sostenida al frente, en una terraza." loading="lazy" /></button>
+        <button class="rise photo" type="button" aria-label="Ampliar foto del lookbook"><img src="img/lb3.jpg" alt="Detalle de la estampa fotografica sobre algodon negro." loading="lazy" /></button>
+      </div>
+    </div>
+    <div class="lb-grupo">
+      <span class="label">Remeras grises</span>
+      <div class="lookbook">
+        <button class="rise photo" type="button" aria-label="Ampliar foto del lookbook"><img src="img/lb-metal.jpg" alt="Remera gris Thairos Metal caminando por la calle, de espaldas." loading="lazy" /></button>
+        <button class="rise photo" type="button" aria-label="Ampliar foto del lookbook"><img src="img/lb-suki.jpg" alt="Remera gris Suki en la calle, cuerpo entero." loading="lazy" /></button>
+      </div>
+    </div>
+    <div class="lb-grupo">
+      <span class="label">Polo Boxy</span>
+      <div class="lookbook">
+        <button class="rise photo" type="button" aria-label="Ampliar foto del lookbook"><img src="img/j-escalera.jpg" alt="Polo Boxy verde en una escalera con alfombra roja." loading="lazy" /></button>
+        <button class="rise photo" type="button" aria-label="Ampliar foto del lookbook"><img src="img/j-espalda.jpg" alt="Espalda del Polo Boxy, con el escudo a la altura del cuello." loading="lazy" /></button>
+        <button class="rise photo" type="button" aria-label="Ampliar foto del lookbook"><img src="img/j-perfil.jpg" alt="Polo Boxy de perfil, frente a una proyeccion del mar." loading="lazy" /></button>
+        <button class="rise photo" type="button" aria-label="Ampliar foto del lookbook"><img src="img/j-sala.jpg" alt="Polo Boxy en una sala blanca, con una proyeccion de fondo." loading="lazy" /></button>
+      </div>
     </div>
   </section>
 
